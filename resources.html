@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1020" />
+  <title>DMVME — Resources</title>
+  <meta name="description" content="DMVME is a mobile-first DMV study web app with practice questions, test mode, revisit mode, and official resource links." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="resources">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="DMVME Home">
+        <div class="brand-mark">D</div>
+        <div class="brand-copy">
+          <h1>DMVME</h1>
+          <p>Study mode, test mode, and smart revisit tracking.</p>
+        </div>
+      </a>
+      <div class="header-chip" data-header-chip>50 questions loaded</div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="page-intro">
+      <div class="eyebrow">📚 One clean spot for the extra study stuff</div>
+      <h2>Official links, question decks, and your local PDF in one place.</h2>
+      <p>The build now includes a separate official DMV written-question deck, your uploaded sample-question PDF, and direct California DMV prep links so she can study without bouncing across random tabs.</p>
+    </section>
+
+    <div class="section-title">
+      <div>
+        <h3>Built-in study extras</h3>
+        <p>Quick ways to go deeper without cluttering the main quiz modes.</p>
+      </div>
+    </div>
+
+    <section class="grid resource-grid">
+      <article class="card resource-card">
+        <h4>Official DMV written test questions</h4>
+        <p>Open the separate question deck to study the official-style written questions in a flashcard flow or browse them in a clean organized list.</p>
+        <div class="inline-actions">
+          <a class="btn btn-primary" href="official.html">Open official question deck</a>
+          <a class="btn btn-secondary" href="https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/" target="_blank" rel="noopener">Open DMV sample tests</a>
+        </div>
+      </article>
+
+      <article class="card resource-card">
+        <h4>Quick built-in guide</h4>
+        <p>Use Study Mode to learn, Test Mode to simulate pressure, Revisit Mode to grind weak spots, and the official deck when she wants simpler question-and-answer reps.</p>
+        <div class="tag-row">
+          <span class="tag">Study</span>
+          <span class="tag">Test</span>
+          <span class="tag">Revisit</span>
+          <span class="tag">Official deck</span>
+        </div>
+      </article>
+    </section>
+
+    <div class="section-title">
+      <div>
+        <h3>Local study pack</h3>
+        <p>Your uploaded PDF is bundled right into this site folder.</p>
+      </div>
+    </div>
+
+    <section class="grid resource-grid">
+      <article class="card resource-card">
+        <h4>Uploaded sample question PDF</h4>
+        <p>This is the same PDF used to seed the current 50-question set inside DMVME.</p>
+        <div class="inline-actions">
+          <a class="btn btn-primary" href="assets/sample-dmv-questions.pdf" target="_blank" rel="noopener">Open local PDF</a>
+          <a class="btn btn-secondary" href="assets/sample-dmv-questions.pdf" download>Download PDF</a>
+        </div>
+      </article>
+
+      <article class="card resource-card">
+        <h4>Fast study loop</h4>
+        <p>A simple winning routine: run Study Mode first, then use the official question deck for faster repetition, then close out with a Test Mode run.</p>
+        <div class="tag-row">
+          <span class="tag">Learn</span>
+          <span class="tag">Repeat</span>
+          <span class="tag">Simulate</span>
+        </div>
+      </article>
+    </section>
+
+    <div class="section-title">
+      <div>
+        <h3>Official California DMV links</h3>
+        <p>These open in a new tab so the app still stays clean.</p>
+      </div>
+    </div>
+
+    <section class="link-list">
+      <a class="link-tile" href="https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/" target="_blank" rel="noopener">
+        <div class="link-copy">
+          <strong>California Driver’s Handbook</strong>
+          <small>Official handbook with the rules of the road.</small>
+        </div>
+        <span class="badge">Official</span>
+      </a>
+
+      <a class="link-tile" href="https://www.dmv.ca.gov/portal/driver-education-and-safety/educational-materials/sample-driver-license-dl-knowledge-tests/" target="_blank" rel="noopener">
+        <div class="link-copy">
+          <strong>Sample Driver’s License Knowledge Tests</strong>
+          <small>Official DMV sample tests and practice question sets.</small>
+        </div>
+        <span class="badge">Official</span>
+      </a>
+
+      <a class="link-tile" href="https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/" target="_blank" rel="noopener">
+        <div class="link-copy">
+          <strong>Prepare for Knowledge and Drive Tests</strong>
+          <small>Extra prep links straight from DMV.</small>
+        </div>
+        <span class="badge">Official</span>
+      </a>
+    </section>
+  </main>
+
+  <nav class="footer-nav" aria-label="Primary">
+    <a href="index.html" data-nav="home"><span class="icon">🏠</span><span>Home</span></a>
+    <a href="study.html" data-nav="study"><span class="icon">🧠</span><span>Study</span></a>
+    <a href="test.html" data-nav="test"><span class="icon">📝</span><span>Test</span></a>
+    <a href="revisit.html" data-nav="revisit"><span class="icon">🔁</span><span>Revisit</span></a>
+    <a href="resources.html" data-nav="resources"><span class="icon">📚</span><span>Resources</span></a>
+  </nav>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

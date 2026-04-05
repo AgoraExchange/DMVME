@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1020" />
+  <title>DMVME — Home</title>
+  <meta name="description" content="DMVME is a mobile-first DMV study web app with practice questions, test mode, revisit mode, and official resource links made for Kassandra.." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="DMVME Home">
+        <div class="brand-mark">D</div>
+        <div class="brand-copy">
+          <h1>DMVME</h1>
+          <p>Practice for the DMV's written exam.</p>
+        </div>
+      </a>
+      <div class="header-chip" data-header-chip>50 questions loaded</div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="page-intro">
+      <div class="eyebrow">✨ Pretty, practical, low‑stress study</div>
+      <h2>DMVME makes DMV prep feel way less annoying.</h2>
+      <p>A streamlined quiz and practice‑test app built for fast reps, realistic exam simulations, and smart revisit tracking. Designed so even long questions and multi‑choice answers stay clean, readable, and stress‑free.</p>
+    </section>
+    
+<section class="grid hero-grid">
+  <div class="card">
+    <div class="badge">Built by Richie for Kassandra</div>
+    <h3 style="font-size:clamp(1.45rem,3vw,2.2rem); margin:14px 0 12px;">A cute, clean DMV study app that doesn’t feel like homework.</h3>
+    <p class="muted">The layout is made to fit long questions and long answers without ugly clipping. Everything stays stacked, readable, and thumb-friendly on your small iphone. "We really need new phones..." - Richie</p>
+    <div class="pill-row" data-recent-focus></div>
+    <div class="hero-actions" style="margin-top:18px;">
+      <a class="btn btn-primary" href="study.html">Open Study Mode</a>
+      <a class="btn btn-secondary" href="test.html">Run Test Mode</a>
+      <a class="btn btn-mint" href="official.html">Official Q's</a>
+    </div>
+  </div>
+  <div class="grid stats-grid">
+    <section class="card metric">
+      <span class="metric-label">Practiced</span>
+      <span class="metric-value" data-stat="practiced">0/50</span>
+      <span class="muted">Cards answered in study mode</span>
+    </section>
+    <section class="card metric">
+      <span class="metric-label">Revisit queue</span>
+      <span class="metric-value" data-stat="revisit">0</span>
+      <span class="muted">Saved because of bookmarks, misses, or slow cards</span>
+    </section>
+    <section class="card metric">
+      <span class="metric-label">Bookmarks</span>
+      <span class="metric-value" data-stat="bookmarked">0</span>
+      <span class="muted">Quick access cards</span>
+    </section>
+  </div>
+</section>
+
+<div class="section-title">
+  <div>
+    <h3>Pick a mode</h3>
+    <p>Same data, different vibes.</p>
+  </div>
+  <button class="btn btn-ghost" data-reset-progress>Reset all progress</button>
+</div>
+
+<section class="grid menu-grid">
+  <article class="card mode-card">
+    <div class="mode-icon">💡</div>
+    <h4>Sample DMV Questions</h4>
+    <p>Walk card by card, tap an answer, and instantly see what’s correct. Great for learning from scratch.</p>
+    <div class="spacer"></div>
+    <a class="btn btn-primary full" href="study.html">Go to Study Mode</a>
+  </article>
+
+  <article class="card mode-card">
+    <div class="mode-icon">🎯</div>
+    <h4>Test Mode</h4>
+    <p>No instant reveal. Just answer, move, and check your score at the end like a more legit practice run.</p>
+    <div class="spacer"></div>
+    <a class="btn btn-secondary full" href="test.html">Start a Test</a>
+  </article>
+
+  <article class="card mode-card">
+    <div class="mode-icon">🔖</div>
+    <h4>Revisit Mode</h4>
+    <p>Every question she bookmarks, misses, or spends too long on gets queued here automatically.</p>
+    <div class="spacer"></div>
+    <a class="btn btn-mint full" href="revisit.html">Review Weak Spots</a>
+  </article>
+
+  <article class="card mode-card">
+    <div class="mode-icon">📚</div>
+    <h4>Resources</h4>
+    <p>Official California DMV links plus the local sample PDF you uploaded, all in one place so she doesn’t have to hunt.</p>
+    <div class="spacer"></div>
+    <div class="stack">
+      <a class="btn btn-secondary full" href="resources.html">Open Resources</a>
+      <a class="btn btn-primary full" href="official.html">Official Written Q's</a>
+    </div>
+  </article>
+</section>
+
+<div class="section-title">
+  <div>
+    <h3>How this version is wired</h3>
+    <p>A clean starter build you can expand fast.</p>
+  </div>
+</div>
+
+<section class="grid resource-grid">
+  <article class="card resource-card">
+    <h4>Long text won’t get chopped</h4>
+    <p>Questions live in a roomy card with a smart scroll area, and answers wrap naturally into larger stacked buttons.</p>
+  </article>
+  <article class="card resource-card">
+    <h4>Auto-revisit logic is already live</h4>
+    <p>If a card sits longer than 2 minutes, it gets flagged for later so she can keep moving and come back cleaner.</p>
+  </article>
+  <article class="card resource-card">
+    <h4>Official written questions are built in now</h4>
+    <p>The Resources section now links to a separate official-style DMV written question deck so she can study those in a cleaner focused flow too.</p>
+    <div class="inline-actions" style="margin-top:14px;">
+      <a class="btn btn-primary" href="official.html">Open official deck</a>
+      <a class="btn btn-secondary" href="resources.html">View resources</a>
+    </div>
+  </article>
+</section>
+
+  </main>
+
+  
+    <nav class="footer-nav" aria-label="Primary">
+      <a href="index.html" data-nav="home"><span class="icon">🏠</span><span>Home</span></a>
+      <a href="study.html" data-nav="study"><span class="icon">🧠</span><span>Study</span></a>
+      <a href="test.html" data-nav="test"><span class="icon">📝</span><span>Test</span></a>
+      <a href="revisit.html" data-nav="revisit"><span class="icon">🔁</span><span>Revisit</span></a>
+      <a href="resources.html" data-nav="resources"><span class="icon">📚</span><span>Resources</span></a>
+    </nav>
+    
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

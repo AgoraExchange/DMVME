@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1020" />
+  <title>DMVME — Official DMV Questions</title>
+  <meta name="description" content="DMVME official-style DMV question deck with flashcard study and searchable organized answers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="official">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="DMVME Home">
+        <div class="brand-mark">D</div>
+        <div class="brand-copy">
+          <h1>DMVME</h1>
+          <p>Study mode, test mode, and smart revisit tracking.</p>
+        </div>
+      </a>
+      <div class="header-chip" data-header-chip>Official DMV deck loading…</div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="page-intro">
+      <div class="eyebrow">📘 Official DMV written test questions</div>
+      <h2>A cleaner way to study the official-style written questions.</h2>
+      <p>This page gives her two ways to study the deck you added: a flashcard-style card player up top and a searchable organized list underneath. Great for quick memorization laps and for hunting down the exact rule she wants to review.</p>
+    </section>
+
+    <section class="official-shell" data-official-root></section>
+  </main>
+
+  <nav class="footer-nav" aria-label="Primary">
+    <a href="index.html" data-nav="home"><span class="icon">🏠</span><span>Home</span></a>
+    <a href="study.html" data-nav="study"><span class="icon">🧠</span><span>Study</span></a>
+    <a href="test.html" data-nav="test"><span class="icon">📝</span><span>Test</span></a>
+    <a href="revisit.html" data-nav="revisit"><span class="icon">🔁</span><span>Revisit</span></a>
+    <a href="resources.html" data-nav="resources"><span class="icon">📚</span><span>Resources</span></a>
+  </nav>
+
+  <script src="official-questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
